@@ -4,7 +4,7 @@ import React from 'react';
 const panels = [
   {
     letter: 'J',
-    image: 'https://i1-c.pinimg.com/1200x/b1/4a/85/b14a85e6ef30b5996297e1816ed511c6.jpg', // Autumn temple/leaves
+    image: 'https://i1-c.pinimg.com/1200x/b1/4a/85/b14a85e6ef30b5996297e1816ed511c6.jpg', // Autumn temple
   },
   {
     letter: 'A',
