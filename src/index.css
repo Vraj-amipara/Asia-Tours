@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Italiana&family=Inter:wght@400;500;600&family=Oswald:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,300;0,400;1,300;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Oswald", ui-sans-serif, system-ui;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+
+  --color-mist-black: #0A0A0A;
+  --color-mountain-cream: #F5E8D3;
+  --color-kimono-white: #FAFAFA;
+  --color-lime-accent: #D4F87A;
+  --color-sakura-pink: #FFB7C5;
+  --color-mouse-gray: #888888;
+}
+
+body {
+  background-color: var(--color-mist-black);
+  color: var(--color-kimono-white);
+  -webkit-font-smoothing: antialiased;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.text-clip-mask {
+  mask-image: linear-gradient(to bottom, black 40%, transparent 65%);
+  -webkit-mask-image: linear-gradient(to bottom, black 40%, transparent 65%);
+}
+
+.outline-text {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.4);
+  color: transparent;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
